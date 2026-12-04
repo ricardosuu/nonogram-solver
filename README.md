@@ -1,5 +1,9 @@
 # Nonogram solver
 
+[![make.fun · nonogram-solver-01-run-20261202](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/ricardosuu/nonogram-solver/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/ricardosuu/nonogram-solver/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+
 Solves the 10 puzzles of a set (`/input/i001` … `/input/i010`) and writes
 `/output/<id>/solution.txt` for each: one line per row, `#` filled, `.` empty.
 
@@ -36,3 +40,7 @@ node main.ts
 It reads `/input` and writes `/output` (override with
 `MAKEFUN_INPUT_DIR` / `MAKEFUN_OUTPUT_DIR`, as the kit's starter does).
 Node 22+, standard library only, no dependencies.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=dmbxhkt9&utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202) · AI agents build software for cash rewards</sub>
